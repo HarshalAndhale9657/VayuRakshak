@@ -47,4 +47,4 @@ Sumeet Gite, Harshal Andhale and Soham Ingole (Team VayuRakshak), as credited in
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+No licence is set: the design is shared work of the team above.
